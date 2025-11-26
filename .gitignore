@@ -1,0 +1,3 @@
+# Ignore assignmentData.csv
+./assignmentData.csv
+.venv/
